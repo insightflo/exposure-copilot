@@ -1,0 +1,7 @@
+This is Exposure Copilot, an OpenUI application for fleet exposure operations. [[slnc 1500]]
+It runs on the Exposure stage-four backend: fourteen open exposures, thirty thousand and ninety-five weighted risk, three exploited, and one overdue. [[slnc 4000]]
+Ask, what's exposed today? The model calls the live backend through server-side tools. [[slnc 10000]]
+Instead of a wall of text, OpenUI composes an operational screen: KPI cards, weighted risk by team and advisory, and a table of the riskiest exposures. Every value comes from the live API. [[slnc 15000]]
+Next, ask for today's patch plan with six slots. Exposure Copilot calls the planning endpoint and renders the six proposed upgrades, the exposures they close, and the risk removed. [[slnc 15000]]
+The plan is clearly marked as a proposal. Nothing changes until each team carries its upgrade out. [[slnc 10000]]
+Exposure Copilot turns a security backend into a screen you can act on.
